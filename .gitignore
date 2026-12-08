@@ -1,0 +1,12 @@
+# Ambiente virtual
+Lib/
+Scripts/
+Include/
+pyvenv.cfg
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Banco SQLite
+*.db
