@@ -23,3 +23,5 @@ plt.title('Distribuição do Valor Total')
 plt.xlabel('Preço (R$)')
 plt.ylabel('Quantidade de Produtos')
 plt.show()
+
+
